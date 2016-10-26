@@ -1,6 +1,4 @@
-Welcome to the UN-DESA-Modelling.github.io wiki!
-
-This site is collaboratively developed by the Department of Economic and Social Affairs and the Office of Information and Communications Technology.
+# This site is collaboratively developed by the Department of Economic and Social Affairs and the Office of Information and Communications Technology.
 
 With the valuable day-to-day contributions from volunteers including:
 
