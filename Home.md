@@ -1,4 +1,4 @@
-This site is collaboratively developed by the Department of Economic and Social Affairs and the Office of Information and Communications Technology.
+This is led by **UN Department of Economic and Social Affairs, the Office of Information and Communications Technology, and partners**.
 
 With the valuable day-to-day contributions from volunteers including:
 
