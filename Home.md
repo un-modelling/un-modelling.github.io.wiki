@@ -6,7 +6,7 @@ This is led by **UN Department of Economic and Social Affairs, the Office of Inf
 With the valuable day-to-day contributions from volunteers including:
 
 ## Rohan Koodli
-![](http://rk900.github.io/RohanKoodli/assets/img/portfolio/profile.jpg)
+![](https://pbs.twimg.com/profile_images/738218794632380416/mer_fEsc.jpg)
 
 Rohan is a high school Web Developer and Python programmer. He likes machine learning, bioinformatics, and making websites. Check out his [website](http://rk900.github.io) and follow him on [GitHub](https://github.com/rk900) and [Twitter](https://twitter.com/rohankoodli).
 
